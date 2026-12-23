@@ -32,7 +32,6 @@ Selisih relatif gradient check: sigmoid = 1.8e-11, tanh = 2.4e-11, relu = 1.6e-1
 - Ambang dipilih dari F1 tertinggi di validasi. Data uji hanya untuk evaluasi akhir.
 
 ## Analisis
-_Draf berdasarkan run dengan parameter contoh (16-8, ReLU, η=0,01, β=0,9). Setelah config.json diganti, cocokkan ulang semua angka dan kesimpulan, lalu tulis dengan bahasa sendiri._
 
 **Pengaruh momentum.** Dengan β=0,9, loss validasi terbaik tercapai di epoch 14; tanpa momentum di epoch 28. Pada bentuk v ← βv + g, gradien yang searah terakumulasi sehingga langkah efektif mendekati η/(1−β), yaitu sekitar 10 kali η. Jadi percepatan ini sebagian besar berasal dari langkah yang lebih besar. Kualitas akhirnya hampir sama: F1 0,613 (momentum) vs 0,631 (tanpa), PR-AUC 0,694 vs 0,692. Selisih F1 hanya berasal dari 1 true positive dan 2 false positive pada 78 kasus fraud di data uji, dengan satu seed. Itu belum cukup untuk menyatakan salah satu lebih baik.
 
