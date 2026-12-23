@@ -1,0 +1,65 @@
+{
+  "config": {
+    "nim": "251552010012",
+    "nama": "NABHAN_ALWI_AR-RIFQI",
+    "parameter_masih_contoh": true,
+    "hidden_layers": [
+      16,
+      8
+    ],
+    "activation": "relu",
+    "learning_rate": 0.01,
+    "momentum": 0.9,
+    "batch_size": 64,
+    "max_epochs": 100,
+    "patience": 10,
+    "seed": 42
+  },
+  "gradient_check": {
+    "sigmoid": 1.840918512298289e-11,
+    "tanh": 2.3692936678617685e-11,
+    "relu": 1.6026052126458516e-11
+  },
+  "model": {
+    "momentum": {
+      "ambang": 0.9418289711748293,
+      "confusion_matrix_[[TN,FP],[FN,TP]]": [
+        [
+          1396,
+          26
+        ],
+        [
+          32,
+          46
+        ]
+      ],
+      "precision": 0.6388888888888888,
+      "recall": 0.5897435897435898,
+      "f1": 0.6133333333333333,
+      "pr_auc": 0.694120072270222,
+      "beta": 0.9,
+      "epoch_terbaik": 14,
+      "epoch_dijalankan": 24
+    },
+    "tanpa_momentum": {
+      "ambang": 0.9244090534913592,
+      "confusion_matrix_[[TN,FP],[FN,TP]]": [
+        [
+          1398,
+          24
+        ],
+        [
+          31,
+          47
+        ]
+      ],
+      "precision": 0.6619718309859155,
+      "recall": 0.6025641025641025,
+      "f1": 0.6308724832214765,
+      "pr_auc": 0.6916419940842509,
+      "beta": 0.0,
+      "epoch_terbaik": 28,
+      "epoch_dijalankan": 38
+    }
+  }
+}

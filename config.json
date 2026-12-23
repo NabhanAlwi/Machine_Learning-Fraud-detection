@@ -1,0 +1,13 @@
+{
+  "nim": "251552010012",
+  "nama": "NABHAN_ALWI_AR-RIFQI",
+  "parameter_masih_contoh": true,
+  "hidden_layers": [16, 8],
+  "activation": "relu",
+  "learning_rate": 0.01,
+  "momentum": 0.9,
+  "batch_size": 64,
+  "max_epochs": 100,
+  "patience": 10,
+  "seed": 42
+}
