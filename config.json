@@ -1,7 +1,7 @@
 {
   "nim": "251552010012",
   "nama": "NABHAN_ALWI_AR-RIFQI",
-  "parameter_masih_contoh": true,
+  "parameter": true,
   "hidden_layers": [16, 8],
   "activation": "relu",
   "learning_rate": 0.01,
